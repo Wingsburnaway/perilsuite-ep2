@@ -40,7 +40,8 @@ window.PS_DATA = (() => {
     { id: "stay-up",     title: "Stay Up" },
     { id: "circles",     title: "Circles" },
     { id: "back-2-rock", title: "Back 2 Rock" },
-    { id: "the-wheel",   title: "The Wheel" }
+    { id: "the-wheel",   title: "The Wheel" },
+    { id: "not-the-same", title: "Not the Same" }
   ];
 
   /* Lyrics Rob publishes for the band. Keyed by song id.
@@ -304,7 +305,8 @@ window.PS_DATA = (() => {
     "stay-up": {},
     "circles": {},
     "back-2-rock": {},
-    "the-wheel": {}
+    "the-wheel": {},
+    "not-the-same": {}
   };
 
   songs.forEach((s, i) => {
